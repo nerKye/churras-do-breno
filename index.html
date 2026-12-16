@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Churras do Breno · 15 de julho</title>
+    <meta name="description" content="Convite para o churrasco de aniversário do Breno, dia 15 de julho.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="container topo__conteudo">
+            <a href="#" class="topo__logo">Churras do Breno</a>
+            <a href="#confirmar" class="botao botao--pequeno">Confirmar presença</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__conteudo">
+                <p class="hero__etiqueta">Você está convidado</p>
+                <h1 class="hero__titulo">Aniversário do Breno com churrasco, sol e música boa.</h1>
+                <p class="hero__data"><span id="dia-semana">Quinta-feira</span>, 15 de julho · a partir das 12h</p>
+                <div class="contagem" aria-label="Contagem regressiva para a festa">
+                    <div class="contagem__item"><span id="dias">--</span><small>dias</small></div>
+                    <div class="contagem__item"><span id="horas">--</span><small>horas</small></div>
+                    <div class="contagem__item"><span id="minutos">--</span><small>min</small></div>
+                    <div class="contagem__item"><span id="segundos">--</span><small>seg</small></div>
+                </div>
+                <a href="#confirmar" class="botao">Quero ir</a>
+            </div>
+        </section>
+
+        <section class="secao">
+            <div class="container">
+                <ul class="infos">
+                    <li class="info">
+                        <span class="info__icone" aria-hidden="true">📅</span>
+                        <h2 class="info__titulo">Quando</h2>
+                        <p>15 de julho, a partir das 12h até o sol ir embora.</p>
+                    </li>
+                    <li class="info">
+                        <span class="info__icone" aria-hidden="true">📍</span>
+                        <h2 class="info__titulo">Onde</h2>
+                        <p>Sítio Recanto do Sol. O endereço vai por mensagem para quem confirmar.</p>
+                    </li>
+                    <li class="info">
+                        <span class="info__icone" aria-hidden="true">👕</span>
+                        <h2 class="info__titulo">Traje</h2>
+                        <p>Roupa confortável e um casaco, porque julho é inverno e o fim de tarde esfria.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="secao secao--creme">
+            <div class="container programacao">
+                <div>
+                    <p class="secao__rotulo">Programação</p>
+                    <h2 class="secao__titulo">Como vai ser o dia</h2>
+                    <ol class="linha">
+                        <li><strong>12h</strong> Chegada, cerveja gelada e petiscos</li>
+                        <li><strong>13h</strong> Primeira rodada da churrasqueira</li>
+                        <li><strong>15h</strong> Roda de samba e violão</li>
+                        <li><strong>17h</strong> Parabéns, bolo e brigadeiro</li>
+                        <li><strong>18h</strong> Fogueira e conversa até cansar</li>
+                    </ol>
+                </div>
+                <img class="programacao__foto"
+                    src="https://images.unsplash.com/photo-1463183427169-5df5a06d5447?w=900&h=900&fit=crop"
+                    alt="Carnes assando na grelha de uma churrasqueira">
+            </div>
+        </section>
+
+        <section class="secao">
+            <div class="container">
+                <p class="secao__rotulo">Cardápio</p>
+                <h2 class="secao__titulo">O que vai ter</h2>
+                <ul class="cardapio">
+                    <li class="prato">
+                        <h3>Na grelha</h3>
+                        <p>Picanha, fraldinha, linguiça toscana e coração de frango.</p>
+                    </li>
+                    <li class="prato">
+                        <h3>Sem carne</h3>
+                        <p>Espetinho de legumes, queijo coalho com mel e cogumelos na manteiga.</p>
+                    </li>
+                    <li class="prato">
+                        <h3>Acompanhamentos</h3>
+                        <p>Farofa, vinagrete, arroz e pão de alho.</p>
+                    </li>
+                    <li class="prato">
+                        <h3>Para beber</h3>
+                        <p>Cerveja, refrigerante, suco e água. Se quiser algo diferente, traga o seu.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="confirmar" class="secao secao--escura">
+            <div class="container confirmar">
+                <div>
+                    <p class="secao__rotulo">Confirmação</p>
+                    <h2 class="secao__titulo">Vai dar para ir?</h2>
+                    <p>Confirme até 10 de julho para a gente calcular a quantidade de carne sem sobrar nem faltar.</p>
+                </div>
+                <form id="form-presenca" class="formulario" novalidate>
+                    <div class="campo">
+                        <label for="nome">Seu nome</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="campo">
+                        <label for="pessoas">Quantas pessoas, contando você?</label>
+                        <select id="pessoas" name="pessoas">
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4 ou mais</option>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <label for="restricao">Alguma restrição alimentar?</label>
+                        <input type="text" id="restricao" name="restricao" placeholder="Ex.: vegetariano, sem lactose">
+                    </div>
+                    <button type="submit" class="botao botao--largo">Confirmar presença</button>
+                    <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>Feito com carinho (e carvão) para o curso Full Stack Designer da EBAC.</p>
+            <p>Evento fictício · Fotos: Unsplash</p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
