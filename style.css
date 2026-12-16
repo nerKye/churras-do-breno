@@ -384,3 +384,19 @@ ol {
         gap: 64px;
     }
 }
+/* Topo no celular: logo e botão em uma linha só */
+.topo__logo,
+.botao--pequeno {
+    white-space: nowrap;
+}
+
+@media (max-width: 380px) {
+    .topo__logo {
+        font-size: 17px;
+    }
+
+    .botao--pequeno {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+}
